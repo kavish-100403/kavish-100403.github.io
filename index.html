@@ -35,7 +35,6 @@
       <a class="brand" href="#top">Kavish Rajpopat</a>
       <ul id="nav-links" class="nav-links">
         <li><a href="#about">About</a></li>
-        <li><a href="#research">Research</a></li>
         <li><a href="#experience">Experience</a></li>
         <li><a href="#projects">Projects</a></li>
         <li><a href="#skills">Skills</a></li>
@@ -74,37 +73,15 @@
       <h2 id="about-title" class="section-title"><span class="num">01</span> About</h2>
       <div class="prose">
         <p>Hi, I'm Kavish Rajpopat, a master's student in Computer Science at NYU Tandon graduating in May 2027. I'm looking for full time roles in software engineering, machine learning, and applied AI.</p>
-        <p>I co-authored IEEE published research on explainable fake news detection, where I built a CNN, LSTM, and BiLSTM ensemble that reached 95.2% accuracy on more than 600,000 articles and used SHAP to make its decisions transparent. On the software side, I've had two pull requests merged into Darnit, an open source Python CLI from the NYU Secure Systems Lab, and I built Snickr, a Flask and PostgreSQL collaboration app with automated tests, CI, and Docker.</p>
-        <p>This fall I built a Spark and Hadoop pipeline over 25.8 million mortgage records, ran generative modeling experiments for brain computer interfaces on NYU HPC, and did Bayesian causal analysis in PyMC.</p>
+        <p>I've had two pull requests merged into Darnit, an open source Python CLI from the NYU Secure Systems Lab, and I built Snickr, a Flask and PostgreSQL collaboration app with automated tests, CI, and Docker.</p>
+        <p>This fall I built a Spark and Hadoop pipeline over 25.8 million mortgage records, ran generative modeling experiments for brain computer interfaces on NYU HPC, and did Bayesian causal analysis in PyMC. I also went back to my undergraduate fake news classifier, whose 99% test accuracy came largely from recognizing source websites, then rebuilt it and tested it on news sources it had never seen.</p>
         <p>I enjoy taking a project from raw data all the way to a tested, usable product.</p>
       </div>
     </section>
 
-    <!-- Research -->
-    <section id="research" class="section wrap" aria-labelledby="research-title">
-      <h2 id="research-title" class="section-title"><span class="num">02</span> Research</h2>
-      <article class="feature">
-        <p class="meta">IEEE Xplore · ICCDS 2025 · July 2025</p>
-        <h3 class="feature-title">Explainable Fake News Detection with Source Credibility and Decision Transparency</h3>
-        <p class="muted">2nd International Conference on Computing and Data Science (ICCDS 2025). Advisor: Dr. Srinarayani K. Three person team.</p>
-        <ul class="bullets">
-          <li>Credibility aware CNN, LSTM, and BiLSTM ensemble reaching 95.2% accuracy, outperforming baseline models by 10%.</li>
-          <li>SHAP explanations and source validation raised reliability to 97.1% across 600K+ articles in a MongoDB pipeline.</li>
-        </ul>
-        <ul class="tags" aria-label="Technologies">
-          <li>Python</li><li>CNN</li><li>LSTM</li><li>BiLSTM</li><li>SHAP</li><li>MongoDB</li>
-        </ul>
-        <p class="feature-links">
-          <a class="text-link" href="https://doi.org/10.1109/ICCDS64403.2025.11209129" target="_blank" rel="noopener">Read the paper <span class="visually-hidden">(DOI 10.1109/ICCDS64403.2025.11209129)</span><span aria-hidden="true">↗</span></a>
-          <span class="doi">DOI 10.1109/ICCDS64403.2025.11209129</span>
-          <a class="text-link" href="https://github.com/kavish-100403/Explainable-Fake-News-Detection" target="_blank" rel="noopener">Code on GitHub <span aria-hidden="true">↗</span></a>
-        </p>
-      </article>
-    </section>
-
     <!-- Experience -->
     <section id="experience" class="section wrap" aria-labelledby="experience-title">
-      <h2 id="experience-title" class="section-title"><span class="num">03</span> Experience</h2>
+      <h2 id="experience-title" class="section-title"><span class="num">02</span> Experience</h2>
       <ol class="timeline">
         <li class="timeline-item">
           <p class="meta">Mar 2026 to Jul 2026</p>
@@ -127,7 +104,7 @@
 
     <!-- Projects -->
     <section id="projects" class="section wrap" aria-labelledby="projects-title">
-      <h2 id="projects-title" class="section-title"><span class="num">04</span> Projects</h2>
+      <h2 id="projects-title" class="section-title"><span class="num">03</span> Projects</h2>
       <div class="cards">
         <article class="card">
           <p class="meta">Dec 2026</p>
@@ -154,6 +131,14 @@
         </article>
 
         <article class="card">
+          <p class="meta">2025, updated Dec 2026</p>
+          <h3>Fake News Detection</h3>
+          <p>Final year team project at SRM; I wrote all the code. CNN, LSTM, and BiLSTM text classifiers combined by averaging their scores, in a Streamlit app that shows each model's score and an LLM based source check, which is a suggestion and not proof. The original 99% test accuracy came largely from recognizing source websites, so I rebuilt the training data with about 196,000 articles, including 130+ news outlets, and retrained the models. Balanced accuracy on unseen sources rose from 64.0% to 89.5%. The models judge writing style and topic, not facts.</p>
+          <ul class="tags" aria-label="Technologies"><li>Python</li><li>TensorFlow</li><li>Keras</li><li>Streamlit</li><li>MongoDB</li><li>Groq API</li><li>Docker</li></ul>
+          <a class="card-link" href="https://github.com/kavish-100403/Explainable-Fake-News-Detection" target="_blank" rel="noopener">GitHub<span class="visually-hidden">: Fake News Detection</span> <span aria-hidden="true">↗</span></a>
+        </article>
+
+        <article class="card">
           <p class="meta">May 2026</p>
           <h3>Snickr</h3>
           <p>A Slack style collaboration app with authentication, workspaces, public and private channels, direct messaging, invitations, message search, and profile management. 14 pytest tests, GitHub Actions CI on Python 3.10 to 3.12, and a non root Docker image with PostgreSQL via Docker Compose.</p>
@@ -167,14 +152,6 @@
           <p>An interactive analytics app for 82K+ collision records with coordinated filters, KPI cards, geospatial hotspot maps, contributing factor analysis, and monthly trends, backed by a reproducible data cleaning pipeline.</p>
           <ul class="tags" aria-label="Technologies"><li>Python</li><li>Pandas</li><li>Plotly</li><li>Dash</li><li>NYC Open Data</li></ul>
           <a class="card-link" href="https://github.com/kavish-100403/nyc-collisions-visualization" target="_blank" rel="noopener">GitHub<span class="visually-hidden">: NYC Traffic Collision Dashboard</span> <span aria-hidden="true">↗</span></a>
-        </article>
-
-        <article class="card">
-          <p class="meta">July 2025</p>
-          <h3>Explainable Fake News Detection</h3>
-          <p>The code behind the IEEE paper: a credibility aware CNN, LSTM, and BiLSTM ensemble with SHAP explanations and source validation, working across 600K+ articles in a MongoDB pipeline.</p>
-          <ul class="tags" aria-label="Technologies"><li>Python</li><li>CNN</li><li>LSTM</li><li>BiLSTM</li><li>SHAP</li><li>MongoDB</li></ul>
-          <a class="card-link" href="https://github.com/kavish-100403/Explainable-Fake-News-Detection" target="_blank" rel="noopener">GitHub<span class="visually-hidden">: Explainable Fake News Detection</span> <span aria-hidden="true">↗</span></a>
         </article>
 
         <article class="card">
@@ -205,10 +182,10 @@
 
     <!-- Skills -->
     <section id="skills" class="section wrap" aria-labelledby="skills-title">
-      <h2 id="skills-title" class="section-title"><span class="num">05</span> Skills</h2>
+      <h2 id="skills-title" class="section-title"><span class="num">04</span> Skills</h2>
       <dl class="skills">
         <div><dt>Languages</dt><dd>Python, SQL, JavaScript, C++, C, HTML, CSS, Solidity</dd></div>
-        <div><dt>ML and data</dt><dd>PyTorch, TensorFlow, Keras, scikit-learn, PyMC, MNE, NLTK, SHAP, Pandas, NumPy, Matplotlib, Plotly, Dash, Streamlit</dd></div>
+        <div><dt>ML and data</dt><dd>PyTorch, TensorFlow, Keras, scikit-learn, PyMC, MNE, NLTK, Pandas, NumPy, Matplotlib, Plotly, Dash, Streamlit</dd></div>
         <div><dt>Big data</dt><dd>PySpark, Spark SQL, Spark MLlib, Hadoop MapReduce, HDFS</dd></div>
         <div><dt>Web and backend</dt><dd>Flask, React.js, Node.js, Jinja2, Bootstrap</dd></div>
         <div><dt>Databases and tools</dt><dd>PostgreSQL, MySQL, MongoDB, Git, Docker, GitHub Actions, pytest, Hardhat, ethers.js</dd></div>
@@ -217,7 +194,7 @@
 
     <!-- Education + Certifications -->
     <section id="education" class="section wrap" aria-labelledby="education-title">
-      <h2 id="education-title" class="section-title"><span class="num">06</span> Education</h2>
+      <h2 id="education-title" class="section-title"><span class="num">05</span> Education</h2>
       <div class="edu">
         <article>
           <p class="meta">May 2027</p>
@@ -242,7 +219,7 @@
 
     <!-- Contact -->
     <section id="contact" class="section wrap contact" aria-labelledby="contact-title">
-      <h2 id="contact-title" class="section-title"><span class="num">07</span> Contact</h2>
+      <h2 id="contact-title" class="section-title"><span class="num">06</span> Contact</h2>
       <p class="contact-lede">I'd love to hear about new grad roles in software engineering, machine learning, applied AI, or data. The best way to reach me is email.</p>
       <p><a class="contact-email" href="mailto:rajpopatkavish@gmail.com">rajpopatkavish@gmail.com</a></p>
       <ul class="hero-links" aria-label="Elsewhere">
